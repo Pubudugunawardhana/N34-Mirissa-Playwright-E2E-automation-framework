@@ -8,7 +8,7 @@ End-to-end UI tests for **N34 Mirissa**, a full-stack beach hotel booking platfo
 [![Allure Report](https://img.shields.io/badge/Allure%20Report-live-orange?logo=qameta&logoColor=white)](https://pubudugunawardhana.github.io/N34-Mirissa-Playwright-E2E-automation-framework/)
 ![Playwright](https://img.shields.io/badge/Playwright-1.65-2EAD33?logo=playwright&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-6.0-3178C6?logo=typescript&logoColor=white)
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue)](LICENSE)
+[![License: All rights reserved](https://img.shields.io/badge/License-All_rights_reserved-red)](LICENSE)
 
 **📊 [View the live Allure test report](https://pubudugunawardhana.github.io/N34-Mirissa-Playwright-E2E-automation-framework/)**: updated by CI on every push to `main`.
 
@@ -245,4 +245,4 @@ Please don't report security issues in public issues. See [SECURITY.md](SECURITY
 
 ## License
 
-This project is licensed under the [MIT License](LICENSE).
+All rights reserved. This code may not be copied, modified or distributed without written permission. See [LICENSE](LICENSE).
