@@ -12,6 +12,8 @@ End-to-end UI tests for **N34 Mirissa**, a full-stack beach hotel booking platfo
 
 **📊 [View the live Allure test report](https://pubudugunawardhana.github.io/N34-Mirissa-Playwright-E2E-automation-framework/)**: updated by CI on every push to `main`.
 
+**🌐 [Visit the live N34 Mirissa site](https://n34-mirissa.vercel.app)**: the hotel booking platform these tests cover.
+
 </div>
 
 ---
