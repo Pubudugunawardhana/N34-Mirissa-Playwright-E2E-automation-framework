@@ -14,6 +14,8 @@ End-to-end UI tests for **N34 Mirissa**, a full-stack beach hotel booking platfo
 
 **🌐 [Visit the live N34 Mirissa site](https://n34-mirissa.vercel.app)**: the hotel booking platform these tests cover.
 
+**💻 [See the N34 Mirissa source code](https://github.com/Pubudugunawardhana/N34-Mirissa)**: the Next.js app repository.
+
 </div>
 
 ---
